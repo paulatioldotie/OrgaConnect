@@ -80,7 +80,7 @@ class HomeViewModel : ViewModel(), KoinComponent {
                 isLoggingIn = false
             )
 
-        navigator.navigate("mainscreen")
+        navigator.navigate("main_screen")
     }
 
     fun launchLearnMore(navController : NavController){
