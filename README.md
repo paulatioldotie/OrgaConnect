@@ -1,12 +1,13 @@
 OrgaConnect app
 
-8 screens:
+Here is a sample Android organisation management app design called OrgaConnect.
 
-Welcome / Login Screen
-Home Dashboard
-Organisation Structure
-Employee Directory
-Tasks & Projects
-Meetings & Calendar
-Reports & Analytics
-Settings & Administration
+The concept includes 8 screens:
+- Welcome / Login
+- Home Dashboard
+- Organisation Structure
+- Employee Directory
+- Tasks & Projects
+- Meetings & Calendar
+- Reports & Analytics
+- Settings & Administration

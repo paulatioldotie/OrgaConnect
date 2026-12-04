@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">OrgaConnect</string>
+    <string name="sign_in">Sign In</string>
+    <string name="create_account">Create Account</string>
+    <string name="learn_more">Learn More</string>
+    <string name="home_screen_subtitle">Work together. Achieve more.</string>
+    <string name="ok">OK</string>
+    <string name="error_message">Error</string>
+    <string name="create_an_account">Create account</string>
+    <string name="register">Register</string>
+    <string name="email">E-mail address</string>
+    <string name="password">Password</string>
+    <string name="cancel">Cancel</string>
+    <string name="welcome_to_orgaconnect">Welcome to OrgaConnect</string>
+    <string name="manage_your_organisations_easily">Manage your organisations easily</string>
+    <string name="track_your_projects_heading">Track your Projects</string>
+    <string name="track_your_projects_details">Track your Projects progress and collaborate with other people</string>
+    <string name="forgot_password">Forgot password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="password_new">New password</string>
+    <string name="update_password">Update password</string>
+    <string name="work_together">Work. Together</string>
+    <string name="the_one_suite_for_all_teams">The one suite for all teams</string>
+    <string name="next">Next</string>
+</resources>
